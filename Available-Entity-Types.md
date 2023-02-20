@@ -66,3 +66,4 @@ All other entities not listed here are NOT supported and will NOT work in game!
 # From 1.19+
 * `Allay`
 * `Frog`
+* `Warden`
