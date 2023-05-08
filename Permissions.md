@@ -7,6 +7,7 @@ THIS PAGE IS UNDER CONSTRUCTION
         * `combatpets.command.add` - Access to the **/pet add** sub-command.
         * `combatpets.command.remove` - Access to the **/pet remove** sub-command.
         * `combatpets.command.food` - Access to the **/pet food** sub-command.
+        * `combatpets.command.catchitem` - Access to the **/pet catchitem** sub-command.
         * `combatpets.command.collection` - Access to the **/pet collection** sub-command.
         * `combatpets.command.menu` - Access to the **/pet menu** sub-command.
         * `combatpets.command.rename` - Access to the **/pet rename** sub-command.
