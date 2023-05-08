@@ -10,3 +10,6 @@ A list of all available custom pet attributes for your pets.
 * `attack_speed` - Attack speed of a Pet. (Vanilla mirror - [GENERIC_ATTACK_SPEED](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html#GENERIC_ATTACK_SPEED))
 * `armor` - Armor bonus of a Pet. (Vanilla mirror - [GENERIC_ARMOR](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html#GENERIC_ARMOR))
 * `horse_jump_strength` - Strength with which a horse will jump. (Vanilla mirror - [HORSE_JUMP_STRENGTH](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/attribute/Attribute.html#HORSE_JUMP_STRENGTH))
+* `max_saturation` - Pet's maximal saturation value. (Custom)
+* `health_regeneration_force` - Pet's health regeneration force (amount of health to regenerate). (Custom)
+* `health_regeneration_speed` - Pet's health regeneration speed (health regeneration interval). (Custom)
