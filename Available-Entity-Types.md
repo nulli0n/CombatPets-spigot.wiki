@@ -1,7 +1,7 @@
 A list of [EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) that can be used as pets.
 All other entities not listed here are NOT supported and will NOT work in game!
 
-# From 1.17+
+# From 1.18+
 * `Bee`
 * `Blaze`
 * `Cat`
