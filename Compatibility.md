@@ -17,8 +17,8 @@ Server Version | Compatibility | Info
 -- | -- | --
 1.20.X | 🟢 Best | Native. Will produce best results.
 1.19.X | 🟢 Good | Some features may be unavailable
-1.18.X | 🟡 Decent | Even more features may be unavailable.
-1.17.X | 🔴 No | Dropped. Upgrade to 1.18+
+1.18.X | 🔴 No | Dropped. Upgrade to 1.19+
+1.17.X | 🔴 No | Dropped. Upgrade to 1.19+
 
 <blockquote>
 ⚠ <b>Disclaimer:</b> There are no guarantees for the plugin features to work for clients connected from lower versions using ViaBackwards/ViaRewind and similar plugins.
