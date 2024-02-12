@@ -1,7 +1,7 @@
 A list of [EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) that can be used as pets.
 All other entities not listed here are NOT supported and will NOT work in game!
 
-# From 1.18+
+* `Allay`
 * `Bee`
 * `Blaze`
 * `Cat`
@@ -16,6 +16,7 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Endermite`
 * `Evoker`
 * `Fox`
+* `Frog`
 * `Ghast`
 * `Goat`
 * `Guardian`
@@ -53,6 +54,7 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Villager`
 * `Vindicator`
 * `Wandering Trader`
+* `Warden`
 * `Witch`
 * `Wither`
 * `Wither Skeleton`
@@ -62,8 +64,3 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Zombie`
 * `Zombie Villager`
 * `Zombified Piglin`
-
-# From 1.19+
-* `Allay`
-* `Frog`
-* `Warden`
