@@ -11,7 +11,6 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Creeper`
 * `Donkey`
 * `Drowned`
-* `Elder Guardian`
 * `Enderman`
 * `Endermite`
 * `Evoker`
@@ -19,7 +18,6 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Frog`
 * `Ghast`
 * `Goat`
-* `Guardian`
 * `Hoglin`
 * `Horse`
 * `Husk`
@@ -31,7 +29,6 @@ All other entities not listed here are NOT supported and will NOT work in game!
 * `Mushroom Cow`
 * `Ocelot`
 * `Panda`
-* `Parrot`
 * `Phantom`
 * `Piglin Brute`
 * `Piglin`
